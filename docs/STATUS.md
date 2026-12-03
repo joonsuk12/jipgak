@@ -50,7 +50,7 @@
 10. [ ] Cloudflare Pages 배포(`*.pages.dev`), 면책 문구, 개인정보 처리방침, 분석(입력값 제외)
 
 ## 다음 세션 메모
-- **다음 세션 시작점 (2026-11-26):** 출시 전 작업 1~5단계 완료(테스트 136개), 6단계 GitHub push·CI 통과. 남은 것은 Cloudflare Pages 연결(사용자) 뒤 배포 주소 점검
+- **다음 세션 시작점 (2026-11-26):** 출시 전 작업 1~5단계 완료(테스트 136개), 6단계 GitHub push·CI 통과. 남은 것은 Cloudflare Pages 연결(사용자가 주말에 본인 브라우저에서 진행 예정, 앱 안 브라우저는 Cloudflare 로그인 보안 확인이 통과되지 않음) 뒤 배포 주소 점검. 레포는 2026-12-03 공개(PUBLIC)로 바뀜(README·화면 캡처는 다른 세션이 추가)
 - 사용자: GitHub 비공개 레포 생성 후 알려 주면 push·CI 첫 실행을 함께 확인
 - 다음 출처 재검증 예정: 2027-02 (분기, D-17). 2027년도 순자산 기준은 통계청 발표 후 바뀜
 - pnpm은 `corepack enable pnpm --install-directory "$APPDATA/npm"`로 설치함 (Program Files 쓰기 권한 없음). pnpm 12.21.0
